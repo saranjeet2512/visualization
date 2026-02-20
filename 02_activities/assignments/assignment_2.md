@@ -11,22 +11,37 @@
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
       Your answer...
+Based on the concepts introduced in Lesson 1, visualizations can be evaluated using three key qualities: aesthetic, substantive, and perceptual. Using these criteria, I assessed one effective visualization and one ineffective visualization from the attached files.
+
+Good Visualization - File attached
+Reason 1 (Aesthetic):
+The heat map is visually appealing and easy to interpret. Its clean layout and balanced color scheme make the information accessible at a glance.
+Reason 2 (Substantive):
+The visualization provides sufficient context and clearly represents the underlying data. The labels, color gradients, and structure allow the viewer to understand the information accurately without ambiguity.
+Reason 3 (Perceptual):
+Although viewers may focus on different areas of the heat map, the clarity of the design ensures that the overall message remains consistent. The visualization supports multiple interpretations while still communicating the intended insights effectively.
+
+Bad Visualization - File attached
+Reason 1 (Aesthetic):
+The flow map is visually cluttered, especially where multiple lines converge. This creates a messy appearance that makes it difficult for the viewer to follow the information.
+Reason 2 (Substantive):
+The visualization lacks essential details about the data being presented. For example, the meaning of the purple lines is not explained, making it impossible to assess the accuracy or relevance of the information.
+Reason 3 (Perceptual):
+Because the visualization provides little context, the intended message is unclear. Without adequate explanation or structure, the audience cannot easily interpret what the graph is meant to convey.
 
 
-
-
-
-
-
-      ```
     - How could this data visualization have been improved?  
       ```
       Your answer...
 
+### **Good Visualization**  
+This visualization is already quite clear and effectively communicates its core information. One potential improvement would be to incorporate visual cues that guide the audience toward the main insight. For example, adding a highlighted box or an arrow could draw attention to the specific area the author intends to emphasize.  
+Additionally, including the total number of games represented—since each square is shown as a percentage—would provide helpful context and make the data more meaningful.
 
-
-
-
+### **Bad Visualization**  
+This visualization could be significantly improved by adding text legends to clarify what the various elements represent. For instance, a legend explaining that the purple lines indicate running routes captured from a fitness‑tracking app would help the audience interpret the graphic accurately.  
+It would also be beneficial to specify the city shown on the map and clarify the difference between the thin and thick lines.  
+Finally, if the intended message is that “people really do love running near water and in parks,” the visualization should highlight bodies of water and park areas to make this insight more apparent.
 
       
       ```
